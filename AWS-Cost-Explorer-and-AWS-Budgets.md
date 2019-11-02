@@ -26,6 +26,24 @@ BUdgets provide AWS clients with a way to see the following information:
 - AWS Budges information is updated up to three times a day
 - Budgets track the relevant unblended costs, subscriptions, refunds and RIs.
 
+
+
+
+The following types of budgets can be created:
+ - cost budgest -  Plan how much is desired to spend on a service
+ -  usage budgest -  plan how much i sdesired to use on one or more servies.
+ -  RI Utilization budges - Define a utilization threshold and receive alerts when the RI usage falls below that threshold.
+	. This shows whether the RIs are unused or under-utilized  
+ - RI coverage budgest - Define a coverage threshold and receive alerts when the number of instance hours that are covered
+by RIs fall below that threshold
+
+
+## AWS Budgets and AWS Organizations
+- single accounts and master and member accounts in an AWS organizations organization can, be default, creat budgets
+-  when you create a budget,  AWS budgets provides a cost explrer graph to help visualize the incurrred cost and usage.
+- If not enabled, AWS budgets enables cost explorer when the first budget is created
+-  THe budget can be created without enabling cost explorer. 
+   -  it can take up to 24 hours for this graph to appear after you or AWS Budgets enables Cost Explorer
 So one good thing about the budget as well is it tracks your usage and based on the information of what
 
 you have used it can alert you that you are going to cross your budget for this month.
