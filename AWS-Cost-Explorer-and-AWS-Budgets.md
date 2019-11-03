@@ -44,47 +44,15 @@ by RIs fall below that threshold
 - If not enabled, AWS budgets enables cost explorer when the first budget is created
 -  THe budget can be created without enabling cost explorer. 
    -  it can take up to 24 hours for this graph to appear after you or AWS Budgets enables Cost Explorer
-So one good thing about the budget as well is it tracks your usage and based on the information of what
 
-you have used it can alert you that you are going to cross your budget for this month.
+If you use consolidated billing in an organization and you own the master account, 
+you can use IAM policies to control access to budgets by member accounts.
 
-Based on that usage so you can be alerted with that how much of the city budget has been used.
+By default, owners of member accounts can create their own budgets but can't create 
+or edit bugets for other users.
+Use IAM to allow another account to administer your budget.
 
-So how much is used.
-
-I had said three thousand dollars so far you have used fourteen hundred dollars and you are halfway
-
-through the month.
-
-So you are good.
-
-It.
-
-Budgets use the cost visualization provide a dubious explorer to show the status of an account budget.
-
-So in order to show it in a graph it will use cost explorer.
-
-For that budgets can be used to create S.A. notifications that will send you notification when when
-
-the usage goes over a budgeted amount.
-
-So I have a budgeted amount and based on the forecast it will see that you are going to cross that or
-
-you have already crossed that depending on the official that you set or when the estimated or forecasted
-
-based on your current usage through the month.
-
-It looks like you are going to cross your budgeted amount so you can get an education as soon as Italy
-
-s realizes that this is most probably going to happen.
-
-But this information is updated up to three times a day and it will track the relevant and blended cost
-
-subscriptions refunds and our eyes.
-
-There is a term used in Europe yes about the blended cost.
-
-What's the blended cost.
+##  What's the blended cost.
 
 The average price or the average price is PER services usage is called a blended cost and blended is
 
@@ -126,17 +94,5 @@ Single accounts and a master account in the Consolidated billing can by default 
 
 accounts or the master account.
 
-They can create budget when you create a budget in.
 
-Budgets provide a caustic paragraph to help visualize the incurred cost and usage and if you have not
-
-enabled cost explorer then it obvious budgets will enable cost of closure when the first budget is created.
-
-Why.
-
-Because it needs to provide you that visual data that you can look at graphs.
-
-The budget can be created without enabling cost explorer as well and it will take sometimes until you
-
-see your data in cost explorer up to 24 hours.
 
